@@ -1,0 +1,20 @@
+
+> reachinbox-onebox@0.1.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 16:53:49 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.2)
+Server running at http://localhost:5000
+[ES] index "emails" already exists
+ES index ready
+[IMAP:gmail1] connect failed: Error: Command failed
+    at ImapFlow.reader (C:\Users\prach\Desktop\ReachInbox\reachinbox-onebox\node_modules\imapflow\lib\imap-flow.js:679:35)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  response: '3 NO [AUTHENTICATIONFAILED] Invalid credentials (Failure)',
+  responseStatus: 'NO',
+  executedCommand: '3 AUTHENTICATE PLAIN',
+  responseText: 'Invalid credentials (Failure)',
+  serverResponseCode: 'AUTHENTICATIONFAILED',
+  authenticationFailed: true
+}
+Terminate batch job (Y/N)? 
+^C
