@@ -6,7 +6,7 @@ The project implements a feature-rich Onebox system with email ingestion, search
 
 ---
 
-## Features Implemented ✅
+## Features Implemented 
 ### Backend (Node.js + TypeScript)
 - **Express Server** with endpoints:
   - `/health` → check server status.
